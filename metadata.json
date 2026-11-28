@@ -1,0 +1,6 @@
+{
+  "name": "WaveguideLab — Rectangular Waveguide Analyzer",
+  "description": "Microwave engineering workbench for rectangular waveguide TE/TM mode generation, cutoff frequency ranking, propagation characteristics, binary search filtering, and Python analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
